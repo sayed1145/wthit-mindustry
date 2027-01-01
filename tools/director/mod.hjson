@@ -1,0 +1,8 @@
+name: "wthit-director"
+displayName: "WTHIT demo director"
+author: "WTHIT port"
+main: "director.Director"
+version: "1.0"
+minGameVersion: "160.5"
+java: true
+hidden: true

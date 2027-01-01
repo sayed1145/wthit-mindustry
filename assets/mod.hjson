@@ -1,0 +1,11 @@
+name: "wthit"
+displayName: "WTHIT 这到底是什么？"
+author: "WTHIT: deirn/badasintended · Mindustry 移植版"
+main: "wthit.WthitMod"
+description: "看向哪里，就告诉你那是什么。移植自 Minecraft 模组 WTHIT：建筑、单位、矿物的高亮信息框，支持电脑与手机，全中文，可在设置中调试。"
+subtitle: "高亮信息显示"
+version: "1.0.0"
+minGameVersion: "160.5"
+java: true
+hidden: true
+repo: ""

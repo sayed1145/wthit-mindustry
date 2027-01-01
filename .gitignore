@@ -1,0 +1,17 @@
+# Build outputs — the release JAR is distributed via GitHub Releases only.
+*.jar
+*.class
+build/
+dist/
+out/
+
+# Local game / tooling data
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Python cache (gen_bundles.py)
+__pycache__/
+*.pyc
